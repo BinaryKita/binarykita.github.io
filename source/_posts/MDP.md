@@ -4,8 +4,7 @@ description: MDP
 tags:
  - MDP
 categories: 
- - 数学
- - 博弈论
+ - 算法
 ---
 
 马尔可夫决策过程（MDP）研究的是:
