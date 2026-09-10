@@ -2,7 +2,8 @@
 title: 马尔可夫决策过程（MDP）
 description: MDP
 tags:
- - MDP
+ - 数学
+ - 博弈
 categories: 
  - 算法
 ---
